@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Vector stores / embeddings (can be large and regenerated)
+chroma_db/
+faiss_index/
+*.index
+*.pkl
+*.bin
+
+# Model weights & caches
+models/
+*.gguf
+*.ggml
+*.safetensors
+.cache/
+
+# Ollama / LLM caches
+ollama_cache/
+
+# Evaluation results (optional: remove if you want to track them)
+# eval/results.json
+
+# Data (optional: remove if you want to track source docs)
+# data/
+
+# Secrets / API keys
+secrets.json
+config.local.*
+
