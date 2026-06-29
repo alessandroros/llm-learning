@@ -1,0 +1,92 @@
+[
+  {
+    "question": "Shipment delayed at customs. What should happen first?",
+    "status_code": 200,
+    "response": {
+      "answer": "Verify HS code, invoice, and packing list.",
+      "confidence": 0.8,
+      "citations": [
+        "CUSTOMS_DELAY_SOP"
+      ],
+      "follow_up_question": null
+    },
+    "checks": {
+      "question": "Shipment delayed at customs. What should happen first?",
+      "valid_answer": true,
+      "valid_confidence": true,
+      "valid_citations": true,
+      "confidence": 0.8,
+      "citations": [
+        "CUSTOMS_DELAY_SOP"
+      ]
+    }
+  },
+  {
+    "question": "What is the process for temperature excursion?",
+    "status_code": 200,
+    "response": {
+      "answer": "The process for temperature excursion includes: Quarantine the affected shipment immediately, capture reefer/sensor logs and temperature timeline, notify QA and the shipper and await disposition decision, document CAPA and preventive controls.",
+      "confidence": 0.8,
+      "citations": [
+        "TEMP_EXCURSION_SOP"
+      ],
+      "follow_up_question": null
+    },
+    "checks": {
+      "question": "What is the process for temperature excursion?",
+      "valid_answer": true,
+      "valid_confidence": true,
+      "valid_citations": true,
+      "confidence": 0.8,
+      "citations": [
+        "TEMP_EXCURSION_SOP"
+      ]
+    }
+  },
+  {
+    "question": "Who should be notified during customs delay?",
+    "status_code": 200,
+    "response": {
+      "answer": "Consignee",
+      "confidence": 0.8,
+      "citations": [
+        "CUSTOMS_DELAY_SOP"
+      ],
+      "follow_up_question": null
+    },
+    "checks": {
+      "question": "Who should be notified during customs delay?",
+      "valid_answer": true,
+      "valid_confidence": true,
+      "valid_citations": true,
+      "confidence": 0.8,
+      "citations": [
+        "CUSTOMS_DELAY_SOP"
+      ]
+    }
+  },
+  {
+    "question": "How to handle a question not covered by SOP documents?",
+    "status_code": 200,
+    "response": {
+      "answer": "For questions not covered by the SOP documents, it is recommended to consult with relevant departments such as quality assurance (QA), legal, or senior management. A risk assessment should be conducted to determine appropriate actions based on company policies and regulatory requirements.",
+      "confidence": 0.4,
+      "citations": [
+        "CUSTOMS_DELAY_SOP",
+        "TEMP_EXCURSION_SOP"
+      ],
+      "follow_up_question": null
+    },
+    "checks": {
+      "question": "How to handle a question not covered by SOP documents?",
+      "valid_answer": true,
+      "valid_confidence": true,
+      "valid_citations": true,
+      "confidence": 0.4,
+      "citations": [
+        "CUSTOMS_DELAY_SOP",
+        "TEMP_EXCURSION_SOP"
+      ]
+    }
+  }
+]
